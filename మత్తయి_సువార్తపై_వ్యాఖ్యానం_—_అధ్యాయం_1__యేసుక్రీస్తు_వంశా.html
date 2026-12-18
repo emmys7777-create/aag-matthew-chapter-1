@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="broadsheet">
+  <title>మత్తయి సువార్తపై వ్యాఖ్యానం — అధ్యాయం 1: యేసుక్రీస్తు వంశావళి మరియు జననం</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500..800;1,400..700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces */
+      --background: #f7f3eb;
+      --surface-container-low: #efe8da;
+      --surface-container: #e6ddcc;
+      --surface-container-high: #ddd2be;
+
+      /* Ink */
+      --on-surface: #1a1817;
+      --on-surface-variant: #4d4845;
+
+      /* Rules */
+      --outline: #33302e;
+      --outline-variant: #cdc3b2;
+
+      /* Accents */
+      --primary: #990f3d;
+      --on-primary: #ffffff;
+      --primary-container: #f4dce2;
+      --on-primary-container: #6b0a2a;
+      --secondary: #0d7680;
+      --tertiary: #0f5499;
+      --error: #b3261e;
+      --on-error: #ffffff;
+
+      /* Data series, in order of use */
+      --data-1: #990f3d;
+      --data-2: #0d7680;
+      --data-3: #0f5499;
+      --data-4: #9a6312;
+      --data-context: #bfb5a4;
+
+      /* Fonts (Telugu families listed first per non-Latin rules) */
+      --font-headline: 'Noto Serif Telugu', 'Bitter', serif;
+      --font-body: 'Noto Serif Telugu', 'Source Serif 4', serif;
+      --font-label: 'Noto Sans Telugu', 'Source Sans 3', sans-serif;
+
+      /* Shape */
+      --rounded: 0;
+      --rounded-lg: 0;
+      --rounded-full: 0;
+
+      /* Style effects */
+      --rule-masthead: 3px double var(--on-surface);
+      --rule-ink: 1px solid var(--on-surface);
+      --rule-section: 2px solid var(--outline);
+      --rule-column: 1px solid var(--outline-variant);
+
+      /* Shared semantic & focus tokens */
+      --positive: #0d7680;
+      --warning: #9a6312;
+      --focus: #990f3d;
+
+      /* Narrative type scale */
+      --display-size: clamp(2.125rem, 1.4rem + 2.8vw, 3.375rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.125rem);
+      --subhead-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem);
+      --body-size: clamp(1.0625rem, 1rem + 0.2vw, 1.15625rem);
+      --label-size: clamp(0.8125rem, 0.78rem + 0.12vw, 0.875rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Broadsheet Typography — Telugu preserves letter-spacing: 0 and text-transform: none */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+      margin: 0;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    h1 {
+      font-weight: 800;
+      font-size: var(--display-size);
+      line-height: 1.18;
+    }
+    h2 {
+      font-weight: 700;
+      font-size: var(--headline-size);
+      line-height: 1.24;
+    }
+    h3 {
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.3;
+    }
+    p {
+      margin: 0 0 var(--space-md) 0;
+      max-width: 65ch;
+      letter-spacing: 0;
+    }
+    p:last-child { margin-bottom: 0; }
+
+    .lede {
+      font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+      color: var(--on-surface-variant);
+      line-height: 1.6;
+      max-width: 58ch;
+      margin-top: var(--space-md);
+    }
+
+    .section-label {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--primary);
+      letter-spacing: 0;
+      text-transform: none;
+      margin-bottom: var(--space-xs);
+      display: block;
+    }
+
+    .tag {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: transparent;
+      padding: 0;
+      letter-spacing: 0;
+      text-transform: none;
+      display: inline-block;
+    }
+    /* Teal drops below 4.5:1 on filled newsprint panels — switch to claret */
+    .dossier-panel .tag,
+    .gematria-stage .tag,
+    .woman-card-btn .tag {
+      color: var(--primary);
+    }
+
+    .num-fig {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-variant-numeric: lining-nums tabular-nums;
+      line-height: 1.1;
+    }
+
+    /* Masthead (Treatment 1 — appears once) */
+    .masthead {
+      border-bottom: var(--rule-ink);
+      padding-bottom: var(--space-lg);
+    }
+    .masthead-line {
+      border-bottom: var(--rule-masthead);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm) var(--space-lg);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-surface);
+      letter-spacing: 0;
+    }
+    .masthead-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs) var(--space-md);
+      margin-top: var(--space-md);
+      padding-top: var(--space-sm);
+      border-top: var(--rule-column);
+    }
+    .nav-anchor {
+      background: transparent;
+      border: none;
+      padding: var(--space-xs) 0;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-color: var(--outline-variant);
+      text-underline-offset: 4px;
+      transition: color var(--dur-micro) var(--ease-out), text-decoration-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-anchor:hover {
+      color: var(--primary);
+      text-decoration-color: var(--primary);
+    }
+
+    /* Hairline Columns (Treatment 3) */
+    .columns-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      border-bottom: var(--rule-column);
+      padding-bottom: var(--space-lg);
+    }
+    .columns-3 > * {
+      border-left: var(--rule-column);
+      padding: var(--space-xs) var(--space-lg);
+      background: transparent;
+    }
+    .columns-3 > :first-child {
+      border-left: 0;
+      padding-left: 0;
+    }
+
+    .columns-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+    }
+    .columns-2 > * {
+      border-left: var(--rule-column);
+      padding: var(--space-xs) var(--space-lg);
+    }
+    .columns-2 > :first-child {
+      border-left: 0;
+      padding-left: 0;
+    }
+
+    /* Section Openings (Treatment 4) */
+    .section-open {
+      border-top: var(--rule-section);
+      padding-top: var(--space-md);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+    }
+
+    .section-header {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* Two-column editorial + interactive split */
+    .editorial-split {
+      container-type: inline-size;
+      display: block;
+    }
+    .split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    /* Scripture Pull Quote */
+    .scripture-quote {
+      border-top: var(--rule-ink);
+      border-bottom: var(--rule-ink);
+      padding: var(--space-md) 0;
+      margin: var(--space-md) 0;
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.125rem, 1.02rem + 0.4vw, 1.3125rem);
+      line-height: 1.5;
+      color: var(--on-surface);
+      max-width: 56ch;
+    }
+    .scripture-ref {
+      display: block;
+      margin-top: var(--space-xs);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--primary);
+    }
+
+    /* Buttons (Broadsheet square) */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: stretch;
+    }
+    .btn-tab {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      text-align: left;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .dossier-panel .btn-tab {
+      background: var(--background);
+      border-color: var(--outline);
+    }
+    .btn-tab:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .btn-tab.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-lg);
+      min-height: 44px;
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary:hover {
+      background: var(--on-primary-container);
+      border-color: var(--on-primary-container);
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container-high);
+    }
+
+    /* Interactive Dossier Panels (ruled or rare filled newsprint panel) */
+    .dossier-panel {
+      background: var(--surface-container-low);
+      border-top: var(--rule-section);
+      border-bottom: var(--rule-ink);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .dossier-panel-bare {
+      border-top: var(--rule-section);
+      border-bottom: var(--rule-ink);
+      padding: var(--space-lg) 0;
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    /* Gematria Interactive Tiles */
+    .gematria-stage {
+      display: grid;
+      gap: var(--space-md);
+      padding: var(--space-lg);
+      background: var(--surface-container-low);
+      border-top: var(--rule-section);
+      border-bottom: var(--rule-ink);
+    }
+    .hebrew-letters-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-sm);
+      direction: rtl;
+    }
+    .hebrew-btn {
+      background: var(--background);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-sm);
+      min-height: 44px;
+      cursor: pointer;
+      display: grid;
+      gap: var(--space-xs);
+      justify-items: center;
+      text-align: center;
+      direction: ltr;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .hebrew-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .hebrew-btn.is-active {
+      background: var(--primary-container);
+      box-shadow: inset 0 -3px 0 var(--primary);
+    }
+    .hebrew-glyph {
+      font-family: 'Source Serif 4', serif;
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--on-surface);
+    }
+    .hebrew-val {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: 1.375rem;
+      color: var(--primary);
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .hebrew-name {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .gematria-sum-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm) var(--space-md);
+      border-top: var(--rule-column);
+      padding-top: var(--space-md);
+    }
+
+    /* Broadsheet Table */
+    .broadsheet-table-wrap {
+      overflow-x: auto;
+    }
+    table.broadsheet-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    table.broadsheet-table thead th {
+      border-top: var(--rule-ink);
+      border-bottom: var(--rule-ink);
+      padding: var(--space-sm) var(--space-md);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-surface);
+      vertical-align: bottom;
+    }
+    table.broadsheet-table thead th:first-child,
+    table.broadsheet-table tbody td:first-child {
+      padding-left: 0;
+    }
+    table.broadsheet-table tbody td {
+      border-bottom: var(--rule-column);
+      padding: var(--space-md);
+      vertical-align: top;
+      font-size: var(--body-size);
+    }
+    table.broadsheet-table tbody tr:last-child td {
+      border-bottom: var(--rule-ink);
+    }
+    .num-cell {
+      font-variant-numeric: lining-nums tabular-nums;
+      font-weight: 700;
+    }
+
+    /* Four Women Selector Grid */
+    .women-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0;
+      border-top: var(--rule-ink);
+      border-bottom: var(--rule-ink);
+    }
+    .woman-card-btn {
+      background: transparent;
+      border: 0;
+      border-left: var(--rule-column);
+      padding: var(--space-md);
+      min-height: 44px;
+      text-align: left;
+      cursor: pointer;
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .woman-card-btn:first-child { border-left: 0; }
+    .woman-card-btn:hover { background: var(--surface-container-low); }
+    .woman-card-btn.is-active {
+      background: var(--primary-container);
+      box-shadow: inset 0 3px 0 var(--primary);
+    }
+    .woman-card-btn.is-active .tag {
+      color: var(--on-primary-container);
+    }
+
+    /* Joseph Narrative Stepper */
+    .stepper-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      border-bottom: var(--rule-ink);
+      padding-bottom: var(--space-sm);
+    }
+    .step-pill {
+      background: transparent;
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-xs) var(--space-md);
+      min-height: 44px;
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .step-pill:hover {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+    }
+    .step-pill.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Contrast Toggle inside Joseph Birth Section */
+    .virtue-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .virtue-box {
+      border-top: var(--rule-section);
+      padding-top: var(--space-sm);
+    }
+
+    /* 6 Theological Themes Grid */
+    .themes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-lg) var(--space-xl);
+      border-bottom: var(--rule-ink);
+      padding-bottom: var(--space-xl);
+    }
+    .theme-item {
+      border-top: var(--rule-column);
+      padding-top: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .theme-num {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: 1.75rem;
+      color: var(--primary);
+      font-variant-numeric: lining-nums tabular-nums;
+      line-height: 1;
+    }
+
+    /* Study Check Quiz */
+    .quiz-options {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .quiz-opt {
+      background: var(--background);
+      border: 1px solid var(--outline);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .quiz-opt:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .quiz-opt:disabled {
+      cursor: default;
+    }
+    .quiz-opt.is-correct {
+      background: var(--background);
+      box-shadow: inset 4px 0 0 var(--positive);
+      border-color: var(--positive);
+    }
+    .quiz-opt.is-wrong {
+      background: var(--primary-container);
+      box-shadow: inset 4px 0 0 var(--error);
+      border-color: var(--error);
+    }
+    .quiz-feedback {
+      padding: var(--space-md);
+      border-left: 3px solid var(--primary);
+      background: var(--background);
+    }
+
+    /* SVG chart/diagram styling via CSS tokens (no inline hex in SVG) */
+    .diagram-wrap {
+      width: 100%;
+      overflow-x: auto;
+      padding: var(--space-sm) 0;
+    }
+    .diagram-svg {
+      width: 100%;
+      min-width: 520px;
+      height: auto;
+      display: block;
+    }
+    .svg-rule { stroke: var(--outline); stroke-width: 1.5; fill: none; }
+    .svg-rule-thin { stroke: var(--outline-variant); stroke-width: 1; fill: none; }
+    .svg-accent { stroke: var(--data-1); stroke-width: 2.5; fill: none; }
+    .svg-teal { stroke: var(--data-2); stroke-width: 2.5; fill: none; }
+    .svg-blue { stroke: var(--data-3); stroke-width: 2.5; fill: none; }
+    .svg-fill-bg { fill: var(--background); }
+    .svg-fill-primary { fill: var(--data-1); }
+    .svg-fill-teal { fill: var(--data-2); }
+    .svg-fill-ink { fill: var(--on-surface); }
+    .svg-text-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 14px;
+      fill: var(--on-surface);
+    }
+    .svg-text-label {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 12px;
+      fill: var(--on-surface-variant);
+    }
+    .svg-text-primary {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 12px;
+      fill: var(--data-1);
+    }
+    .svg-text-teal {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 12px;
+      fill: var(--data-2);
+    }
+
+    /* Footer */
+    .source-footer {
+      border-top: var(--rule-section);
+      padding-top: var(--space-md);
+      padding-bottom: var(--space-xl);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* Reveal animation */
+    .fade-panel {
+      animation: panelFade var(--dur-short) var(--ease-out);
+    }
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Container queries for splits */
+    @container (max-width: 780px) {
+      .split-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-lg);
+      }
+    }
+
+    /* Mobile page-level breakpoint */
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .columns-3, .columns-2, .women-grid, .themes-grid, .virtue-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .columns-3 > *, .columns-2 > * {
+        border-left: 0;
+        border-top: var(--rule-column);
+        padding: var(--space-md) 0;
+      }
+      .columns-3 > :first-child, .columns-2 > :first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+      .woman-card-btn {
+        border-left: 0;
+        border-top: var(--rule-column);
+      }
+      .woman-card-btn:first-child { border-top: 0; }
+      .woman-card-btn.is-active {
+        box-shadow: inset 4px 0 0 var(--primary);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- MASTHEAD -->
+    <header class="masthead">
+      <div class="masthead-line">
+        <span>మత్తయి సువార్తపై వ్యాఖ్యానం · అధ్యాయం 1</span>
+        <span>వచనాలు 1:1–25 · వంశావళి &amp; జననం</span>
+      </div>
+      <h1>యేసుక్రీస్తు వంశావళి మరియు జననం: దేవుని రక్షణ ప్రణాళిక పరిపూర్ణత</h1>
+      <p class="lede">
+        మత్తయి సువార్త మొదటి అధ్యాయం యేసుక్రీస్తు ఎవరో తెలియజేయడంతో ప్రారంభమవుతుంది. ఆయన చరిత్రలో అకస్మాత్తుగా ప్రత్యక్షమైన వ్యక్తి కాదు; అబ్రాహాముకు చేసిన వాగ్దానం నుండి దావీదు రాజ్యవాగ్దానం, బబులోను చెర మీదుగా దేవుడు ఇశ్రాయేలు చరిత్ర అంతటా నడిపించిన రక్షణ ప్రణాళికకు ఆయనే పరిపూర్ణత.
+      </p>
+      <nav class="masthead-nav" aria-label="అధ్యాయ విభాగాలు">
+        <button type="button" class="nav-anchor" onclick="scrollToSection('sec-titles')">1. మత్తయి 1:1 బిరుదులు</button>
+        <button type="button" class="nav-anchor" onclick="scrollToSection('sec-gematria')">2. మూడు 14 తరాలు &amp; గెమాట్రియా</button>
+        <button type="button" class="nav-anchor" onclick="scrollToSection('sec-compare')">3. మత్తయి vs లూకా వంశావళులు</button>
+        <button type="button" class="nav-anchor" onclick="scrollToSection('sec-women')">4. వంశావళిలో నలుగురు స్త్రీలు</button>
+        <button type="button" class="nav-anchor" onclick="scrollToSection('sec-birth')">5. యేసు జననం &amp; యోసేపు (1:18–25)</button>
+        <button type="button" class="nav-anchor" onclick="scrollToSection('sec-themes')">6. ప్రధాన వేదాంత సందేశాలు</button>
+      </nav>
+    </header>
+
+    <!-- CHAPTER STRUCTURE OVERVIEW -->
+    <section class="columns-3" aria-label="అధ్యాయం 1 నిర్మాణ సారాంశం">
+      <div>
+        <span class="tag">మొదటి భాగం · మత్తయి 1:1–17</span>
+        <h3>యేసుక్రీస్తు వంశావళి</h3>
+        <p>యేసు ఇశ్రాయేలు చరిత్రతో, అబ్రాహాముకు చేయబడిన వాగ్దానాలతో, దావీదుకు ఇవ్వబడిన రాజ్యవాగ్దానంతో ఎలా సంబంధమున్నవాడో మూడు 14 తరాల క్రమంలో నిరూపిస్తుంది.</p>
+      </div>
+      <div>
+        <span class="tag">రెండవ భాగం · మత్తయి 1:18–25</span>
+        <h3>యేసుక్రీస్తు జననం</h3>
+        <p>ఆయన సాధారణ మానవ జనన ఫలితంగా కాకుండా పరిశుద్ధాత్మవలన జన్మించినవాడని, యోసేపు నీతి–కరుణ–విధేయతల కోణం నుండి వివరిస్తుంది.</p>
+      </div>
+      <div>
+        <span class="tag">సువార్త కేంద్రం · మత్తయి 1:21–23</span>
+        <h3>యేసు మరియు ఇమ్మానుయేలు</h3>
+        <p>తన ప్రజలను వారి పాపముల నుండి రక్షించు రక్షకుడు (యేసు), మరియు యుగసమాప్తి వరకు మనతో ఉండే దేవుని సన్నిధి (ఇమ్మానుయేలు).</p>
+      </div>
+    </section>
+
+    <!-- SECTION 1: TITLES IN MATTHEW 1:1 -->
+    <section id="sec-titles" class="section-open">
+      <div class="section-header">
+        <span class="section-label">భాగం 1 · మత్తయి 1:1 విశ్లేషణ</span>
+        <h2>ఒక్క వచనంలో ముగ్గురు మహాపురుషుల చరిత్ర: యేసుక్రీస్తు, దావీదు, అబ్రాహాము</h2>
+      </div>
+
+      <div class="editorial-split">
+        <div class="split-grid">
+          <div>
+            <blockquote class="scripture-quote">
+              “అబ్రాహాము కుమారుడగు దావీదు కుమారుడైన యేసు క్రీస్తు వంశావళి.”
+              <span class="scripture-ref">మత్తయి 1:1</span>
+            </blockquote>
+            <p>
+              ఆధునిక పాఠకునికి ఒక సువార్త వంశావళితో ప్రారంభమవడం కొంత అసాధారణంగా అనిపించవచ్చు. కానీ యూదుల సమాజంలో వంశావళి ఒక వ్యక్తి కుటుంబం, గోత్రం, యాజకత్వం లేదా రాజవంశానికి చెందినవాడా అనే గుర్తింపును నిర్ధారించే ప్రధాన ఆధారం.
+            </p>
+            <p>
+              మత్తయి తన మొదటి వాక్యంలోనే యేసును ఇశ్రాయేలు చరిత్రకు బయటి వ్యక్తి కాదని నిరూపిస్తూ, దేవుని వాగ్దానాల గమ్యస్థానంగా పరిచయం చేస్తున్నాడు. క్రింది బిరుదులను ఎంచుకుని వాటి వేదాంత లోతును పరిశీలించండి.
+            </p>
+          </div>
+
+          <div class="dossier-panel">
+            <span class="section-label">బిరుదుల అన్వేషణి — ఒక బిరుదును ఎంచుకోండి</span>
+            <div class="btn-row" role="tablist" aria-label="మత్తయి 1:1 బిరుదులు">
+              <button type="button" class="btn-tab is-active" role="tab" aria-selected="true" id="tab-title-0" onclick="selectTitle(0)">యేసుక్రీస్తు</button>
+              <button type="button" class="btn-tab" role="tab" aria-selected="false" id="tab-title-1" onclick="selectTitle(1)">దావీదు కుమారుడు</button>
+              <button type="button" class="btn-tab" role="tab" aria-selected="false" id="tab-title-2" onclick="selectTitle(2)">అబ్రాహాము కుమారుడు</button>
+              <button type="button" class="btn-tab" role="tab" aria-selected="false" id="tab-title-3" onclick="selectTitle(3)">వంశావళి గ్రంథము</button>
+            </div>
+            <div id="title-detail-box" class="fade-panel" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: THREE 14 GENERATIONS & GEMATRIA -->
+    <section id="sec-gematria" class="section-open">
+      <div class="section-header">
+        <span class="section-label">భాగం 2 · మత్తయి 1:2–17 &amp; 1:17 నిర్మాణం</span>
+        <h2>మూడు ‘పద్నాలుగు’ తరాలు: ఇశ్రాయేలు మలుపులు మరియు దావీదు నామ సంకేతం</h2>
+      </div>
+
+      <div class="editorial-split">
+        <div class="split-grid">
+          <div>
+            <blockquote class="scripture-quote">
+              “కాబట్టి అబ్రాహాము మొదలుకొని దావీదు వరకు తరములన్నియు పద్నాలుగు తరములు; దావీదు మొదలుకొని బబులోనుకు చెరపట్టబడువరకు పద్నాలుగు తరములు; బబులోనుకు చెరపట్టబడిన కాలము మొదలుకొని క్రీస్తువరకు పద్నాలుగు తరములు.”
+              <span class="scripture-ref">మత్తయి 1:17</span>
+            </blockquote>
+            <p>
+              మత్తయి 1:2–16 సాధారణ కుటుంబ రిజిస్టర్ కాదు; అది ఇశ్రాయేలు చరిత్రను క్రీస్తు వైపు నడిపించే వేదాంత చరిత్ర. పాత నిబంధనలోని కొన్ని పేర్లు ఇందులో వదిలివేయబడినప్పటికీ, ప్రాచీన వంశావళులలో ఎంపిక చేసి తరాలను కూర్చడం సాధారణ పద్ధతి (“తండ్రి” అంటే పూర్వీకుడు అని కూడా అర్థం).
+            </p>
+            <p>
+              అబ్రాహాముతో వాగ్దానం ప్రారంభమై, “రాజైన దావీదు” (1:6) వద్ద రాజ్య రూపం దాల్చి, బబులోను చెర అనే తీర్పు-అంధకారాన్ని దాటుకొని క్రీస్తులో నెరవేర్పుకు చేరింది. మానవ వైఫల్యం దేవుని రక్షణ ప్రణాళికను ఆపలేదని ఈ వంశావళి నిరూపిస్తుంది.
+            </p>
+
+            <!-- 3-Stage Interactive Era Stepper -->
+            <div class="dossier-panel-bare" style="margin-top: var(--space-lg);">
+              <span class="section-label">చరిత్రలో మూడు దశలు — ఒక్కో దశను పరిశీలించండి</span>
+              <div class="btn-row" role="tablist" aria-label="వంశావళి మూడు దశలు">
+                <button type="button" class="btn-tab is-active" role="tab" aria-selected="true" id="era-btn-0" onclick="selectEra(0)">1. అబ్రాహాము → దావీదు (14)</button>
+                <button type="button" class="btn-tab" role="tab" aria-selected="false" id="era-btn-1" onclick="selectEra(1)">2. దావీదు → చెర (14)</button>
+                <button type="button" class="btn-tab" role="tab" aria-selected="false" id="era-btn-2" onclick="selectEra(2)">3. చెర → క్రీస్తు (14)</button>
+              </div>
+              <div id="era-detail-box" class="fade-panel" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- Interactive Gematria Explorer -->
+          <div class="gematria-stage">
+            <div>
+              <span class="section-label">హెబ్రీ గెమాట్రియా (Gematria) పరిశీలన</span>
+              <h3>“దావీదు” (דָּוִד) నామ సంఖ్యా విలువ = 14</h3>
+              <p style="margin-top: var(--space-xs); color: var(--on-surface-variant);">
+                ప్రాచీన హెబ్రీలో వర్ణమాల అక్షరాలనే సంఖ్యలుగా ఉపయోగించేవారు. అక్షరాల విలువలను కూడి అర్థాన్ని వెలికితీసే పద్ధతిని ‘గెమాట్రియా’ అంటారు. ప్రతి హెబ్రీ అక్షరంపై క్లిక్ చేసి కూడికను చూడండి:
+              </p>
+            </div>
+
+            <div class="hebrew-letters-row" aria-label="దావీదు హెబ్రీ అక్షరాలు">
+              <button type="button" class="hebrew-btn is-active" id="gem-btn-0" onclick="toggleGematria(0)" aria-pressed="true">
+                <span class="hebrew-glyph" lang="he">ד</span>
+                <span class="hebrew-name">దాలెత్ (4వ అక్షరం)</span>
+                <span class="hebrew-val">4</span>
+              </button>
+              <button type="button" class="hebrew-btn is-active" id="gem-btn-1" onclick="toggleGematria(1)" aria-pressed="true">
+                <span class="hebrew-glyph" lang="he">ו</span>
+                <span class="hebrew-name">వావ్ (6వ అక్షరం)</span>
+                <span class="hebrew-val">6</span>
+              </button>
+              <button type="button" class="hebrew-btn is-active" id="gem-btn-2" onclick="toggleGematria(2)" aria-pressed="true">
+                <span class="hebrew-glyph" lang="he">ד</span>
+                <span class="hebrew-name">దాలెత్ (4వ అక్షరం)</span>
+                <span class="hebrew-val">4</span>
+              </button>
+            </div>
+
+            <div class="gematria-sum-bar">
+              <div>
+                <span class="section-label" style="margin-bottom: 0;">ప్రస్తుత మొత్తం విలువ</span>
+                <div id="gem-equation" class="num-fig" style="font-size: 1.5rem; color: var(--on-surface);">4 + 6 + 4 = 14</div>
+              </div>
+              <button type="button" class="btn-secondary" onclick="resetGematria()">మొత్తం 14 చూపు</button>
+            </div>
+
+            <div style="border-top: var(--rule-column); padding-top: var(--space-md);">
+              <p style="font-size: 0.95rem;">
+                <strong>మూడు సార్లు 14 (3 × 14) ఎందుకు?</strong>
+              </p>
+              <ul style="margin: var(--space-xs) 0 0 0; padding-left: var(--space-lg); display: grid; gap: var(--space-xs); font-size: 0.95rem;">
+                <li><strong>మెస్సీయ సంకేతం:</strong> యూదుల కోసం రాసిన మత్తయి, యేసు “దావీదు కుమారుడు” అని 3×14 అమరిక ద్వారా సూచించి ఉండవచ్చు.</li>
+                <li><strong>జ్ఞాపకశక్తి నిర్మాణం:</strong> మూడు 14 తరాల విభజన వంశావళిని గుర్తుంచుకోవడానికి సహాయపడుతుంది.</li>
+                <li><strong>వేదాంత సందేశం:</strong> వాగ్దానం → రాజ్యం → చెర → క్రీస్తులో నెరవేర్పు అనే చరిత్ర గతిని చూపుతుంది.</li>
+              </ul>
+              <p style="margin-top: var(--space-sm); color: var(--on-surface-variant); font-size: 0.9rem;">
+                <em>గమనిక:</em> మత్తయి ఈ సంఖ్యకు కారణాన్ని గ్రంథంలో నేరుగా వివరించలేదు కాబట్టి, గెమాట్రియాను నిశ్చయమైన ఏకైక సత్యంగా కాకుండా బలమైన సాధ్యమైన వివరణగా గమనించాలి.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MATTHEW VS LUKE COMPARISON -->
+    <section id="sec-compare" class="section-open">
+      <div class="section-header">
+        <span class="section-label">తులనాత్మక పరిశీలన · మత్తయి 1 vs లూకా 3:23–38</span>
+        <h2>మత్తయి మరియు లూకా వంశావళుల మధ్య వ్యత్యాసం మరియు ఐక్యత</h2>
+      </div>
+
+      <p>
+        సువార్తలలో యేసు వంశావళి మత్తయితో పాటు లూకాలోనూ (3:23–38) నమోదైంది. అబ్రాహాము నుండి దావీదు వరకు అనేక పేర్లు సమానంగా ఉన్నప్పటికీ, దావీదు తర్వాత రెండు మార్గాలు వేరవుతాయి.
+      </p>
+
+      <div class="broadsheet-table-wrap">
+        <table class="broadsheet-table">
+          <thead>
+            <tr>
+              <th>అంశం</th>
+              <th>మత్తయి వంశావళి (1:1–17)</th>
+              <th>లూకా వంశావళి (3:23–38)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>క్రమం &amp; దిశ</strong></td>
+              <td>అబ్రాహాము నుండి ముందుకు యేసు వరకు</td>
+              <td>యేసు నుండి వెనుకకు ఆదాము వరకు</td>
+            </tr>
+            <tr>
+              <td><strong>దావీదు తర్వాత కుమారుడు</strong></td>
+              <td>సొలొమోను (రాజవంశ రేఖ)</td>
+              <td>నాతాను (లూకా 3:31)</td>
+            </tr>
+            <tr>
+              <td><strong>పండితుల ముఖ్య అభిప్రాయాలు</strong></td>
+              <td>యోసేపు వంశావళి, లేదా చట్టపరమైన/రాజవంశ దావీదు వారసత్వం</td>
+              <td>మరియ వంశావళి, లేదా మరో కుటుంబ వంశరేఖ</td>
+            </tr>
+            <tr>
+              <td><strong>ప్రధాన వేదాంత లక్ష్యం</strong></td>
+              <td>యేసు దావీదు వంశానికి చెందిన మెస్సీయ రాజు అని యూదులకు నిరూపించడం</td>
+              <td>యేసు సకల మానవాళికి (ఆదాము సంతానం) రక్షకుడని చూపించడం</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color: var(--on-surface-variant); font-size: 0.95rem;">
+        దావీదు తర్వాత వచ్చే ఈ భేదానికి పండితులందరూ పూర్తిగా అంగీకరించే ఒకే పరిష్కారం లేకపోయినా, మత్తయి ఉద్దేశ్యం స్పష్టం: యేసు దావీదు వంశంలో వాగ్దానం చేయబడిన మెస్సీయ రాజు.
+      </p>
+    </section>
+
+    <!-- SECTION 4: FOUR WOMEN IN THE GENEALOGY -->
+    <section id="sec-women" class="section-open">
+      <div class="section-header">
+        <span class="section-label">భాగం 3 · ప్రాచీన సంప్రదాయానికి భిన్నమైన ఎంపిక</span>
+        <h2>వంశావళిలో నలుగురు స్త్రీలు: పాపులు, అన్యజనుల మధ్య పనిచేసే దేవుని కృప</h2>
+      </div>
+      <p>
+        ప్రాచీన యూదుల వంశావళులలో స్త్రీల పేర్లను చేర్చడం సాధారణ పద్ధతి కాదు. కానీ మత్తయి ప్రత్యేకంగా నలుగురు స్త్రీలను పేర్కొన్నాడు. వీరిలో పలువురు అన్యజనులతో సంబంధమున్నవారు మరియు సామాజికంగా సంక్లిష్ట జీవిత నేపథ్యం గలవారు. ఒక్కో స్త్రీపై క్లిక్ చేసి వారి కథ, వేదాంత సందేశాన్ని చదవండి.
+      </p>
+
+      <div class="women-grid" role="tablist" aria-label="వంశావళిలో నలుగురు స్త్రీలు">
+        <button type="button" class="woman-card-btn is-active" role="tab" aria-selected="true" id="woman-tab-0" onclick="selectWoman(0)">
+          <span class="tag">ఆదికాండము 38</span>
+          <h3>తామారు</h3>
+          <span style="color: var(--on-surface-variant); font-size: 0.92rem;">సంక్లిష్ట కుటుంబ పరిస్థితి</span>
+        </button>
+        <button type="button" class="woman-card-btn" role="tab" aria-selected="false" id="woman-tab-1" onclick="selectWoman(1)">
+          <span class="tag">యెరికో · అన్యజనురాలు</span>
+          <h3>రాహాబు</h3>
+          <span style="color: var(--on-surface-variant); font-size: 0.92rem;">విశ్వాసంతో స్పందించిన స్త్రీ</span>
+        </button>
+        <button type="button" class="woman-card-btn" role="tab" aria-selected="false" id="woman-tab-2" onclick="selectWoman(2)">
+          <span class="tag">మోయాబీయురాలు</span>
+          <h3>రూతు</h3>
+          <span style="color: var(--on-surface-variant); font-size: 0.92rem;">ఇశ్రాయేలు దేవుని వైపు మళ్లినది</span>
+        </button>
+        <button type="button" class="woman-card-btn" role="tab" aria-selected="false" id="woman-tab-3" onclick="selectWoman(3)">
+          <span class="tag">దావీదు పాప స్మరణ</span>
+          <h3>ఊరియా భార్య</h3>
+          <span style="color: var(--on-surface-variant); font-size: 0.92rem;">బత్షెబా పేరు బదులు ఈ ప్రస్తావన</span>
+        </button>
+      </div>
+
+      <div id="woman-detail-panel" class="dossier-panel fade-panel" aria-live="polite"></div>
+    </section>
+
+    <!-- SECTION 5: BIRTH OF JESUS & JOSEPH'S PERSPECTIVE -->
+    <section id="sec-birth" class="section-open">
+      <div class="section-header">
+        <span class="section-label">భాగం 4 · మత్తయి 1:18–25</span>
+        <h2>యేసుక్రీస్తు జననం: యోసేపు సంఘర్షణ, స్వప్నం మరియు మౌన విధేయత</h2>
+      </div>
+      <p>
+        లూకా సువార్త మరియకు వచ్చిన దూత సందేశాన్ని వివరిస్తే, మత్తయి 1:18–25 ప్రధానంగా <strong>యోసేపు దృష్టికోణం</strong> నుండి కథను చెబుతుంది. యేసు దావీదు వంశంతో చట్టపరమైన సంబంధం పొందడం, అదే సమయంలో పరిశుద్ధాత్మవలన జన్మించడం ఈ భాగంలోని కేంద్ర సత్యం. క్రింది ఐదు దశల ద్వారా వచనాలను పరిశీలించండి.
+      </p>
+
+      <!-- 5-Step Interactive Birth Narrative -->
+      <div class="dossier-panel-bare">
+        <div class="stepper-controls" role="tablist" aria-label="యేసు జనన దశలు">
+          <button type="button" class="step-pill is-active" role="tab" aria-selected="true" id="birth-step-0" onclick="selectBirthStep(0)">1:18 నిశ్చితార్థం</button>
+          <button type="button" class="step-pill" role="tab" aria-selected="false" id="birth-step-1" onclick="selectBirthStep(1)">1:19 నీతి &amp; కరుణ</button>
+          <button type="button" class="step-pill" role="tab" aria-selected="false" id="birth-step-2" onclick="selectBirthStep(2)">1:20 స్వప్న సందేశం</button>
+          <button type="button" class="step-pill" role="tab" aria-selected="false" id="birth-step-3" onclick="selectBirthStep(3)">1:21–23 యేసు &amp; ఇమ్మానుయేలు</button>
+          <button type="button" class="step-pill" role="tab" aria-selected="false" id="birth-step-4" onclick="selectBirthStep(4)">1:24–25 విధేయత &amp; జననం</button>
+        </div>
+
+        <div id="birth-step-content" class="fade-panel" aria-live="polite"></div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); padding-top: var(--space-sm); border-top: var(--rule-column);">
+          <button type="button" class="btn-secondary" id="birth-prev-btn" onclick="stepBirth(-1)">మునుపటి వచనం</button>
+          <span id="birth-step-counter" class="tag">దశ 1 / 5</span>
+          <button type="button" class="btn-primary" id="birth-next-btn" onclick="stepBirth(1)">తదుపరి వచనం</button>
+        </div>
+      </div>
+
+      <!-- Gospel Bookends Visual Diagram: Matthew 1:23 <-> 28:20 -->
+      <div class="dossier-panel" style="margin-top: var(--space-md);">
+        <div>
+          <span class="section-label">సువార్త నిర్మాణపు ఆద్యంత బంధం (Inclusio)</span>
+          <h3>మత్తయి 1:23 నుండి 28:20 వరకు — దైవసన్నిధి మరియు సర్వజన రక్షణ</h3>
+          <p style="margin-top: var(--space-xs);">
+            మత్తయి సువార్త రెండు ప్రధాన వాగ్దానాలతో ప్రారంభమై, అవే రెండు వాగ్దానాల పరిపూర్ణతతో ముగుస్తుంది: అబ్రాహాము ద్వారా సమస్త జనులకు ఆశీర్వాదం (1:1 → 28:19), మరియు దేవుడు మనతో ఉండుట (1:23 → 28:20).
+          </p>
+        </div>
+        <div class="diagram-wrap">
+          <svg class="diagram-svg" viewBox="0 0 760 190" role="img" aria-label="మత్తయి 1 నుండి మత్తయి 28 వరకు ఇమ్మానుయేలు మరియు సర్వజన రక్షణ అనుసంధాన రేఖాచిత్రం">
+            <!-- Top Arc: Immanuel -->
+            <path class="svg-accent" d="M 110 64 C 240 12, 520 12, 650 64" />
+            <circle class="svg-fill-primary" cx="110" cy="64" r="5" />
+            <circle class="svg-fill-primary" cx="650" cy="64" r="5" />
+            <text class="svg-text-primary" x="380" y="24" text-anchor="middle">“ఇమ్మానుయేలు — దేవుడు మనకు తోడు”</text>
+
+            <!-- Start Box (Ch 1) -->
+            <rect class="svg-fill-bg svg-rule" x="15" y="64" width="195" height="62" />
+            <text class="svg-text-title" x="28" y="88">మత్తయి 1:1, 21–23</text>
+            <text class="svg-text-label" x="28" y="108">అబ్రాహాము కుమారుడు · దేవుడు మనతో</text>
+
+            <!-- End Box (Ch 28) -->
+            <rect class="svg-fill-bg svg-rule" x="550" y="64" width="195" height="62" />
+            <text class="svg-text-title" x="563" y="88">మత్తయి 28:19–20</text>
+            <text class="svg-text-label" x="563" y="108">సమస్త జనులకు · సదాకాలము మీతో</text>
+
+            <!-- Center Spine -->
+            <line class="svg-rule-thin" x1="210" y1="95" x2="550" y2="95" stroke-dasharray="4 4" />
+            <text class="svg-text-label" x="380" y="90" text-anchor="middle">యేసుక్రీస్తు జీవితము, సిలువ, పునరుత్థానము</text>
+
+            <!-- Bottom Arc: All Nations -->
+            <path class="svg-teal" d="M 110 126 C 240 178, 520 178, 650 126" />
+            <circle class="svg-fill-teal" cx="110" cy="126" r="5" />
+            <circle class="svg-fill-teal" cx="650" cy="126" r="5" />
+            <text class="svg-text-teal" x="380" y="176" text-anchor="middle">అబ్రాహాము వాగ్దానం (1:1) → సమస్త జనులను శిష్యులుగా చేయుడి (28:19)</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: 6 THEOLOGICAL THEMES & SUMMARY -->
+    <section id="sec-themes" class="section-open">
+      <div class="section-header">
+        <span class="section-label">భాగం 5 · అధ్యాయ సారాంశం</span>
+        <h2>అధ్యాయం 1 యొక్క ఆరు ప్రధాన వేదాంత సందేశాలు</h2>
+      </div>
+
+      <div class="themes-grid">
+        <article class="theme-item">
+          <span class="theme-num">01</span>
+          <h3>దేవుని రక్షణ చరిత్రకు పరిపూర్ణత</h3>
+          <p>యేసు కథ మత్తయి 1లో ప్రారంభం కాదు; అబ్రాహాము వాగ్దానం, దావీదు రాజ్యం, బబులోను చెర మీదుగా సాగిన చరిత్ర క్రీస్తులో నెరవేరింది. దేవుని వాగ్దానాలు విఫలం కాలేదు.</p>
+        </article>
+        <article class="theme-item">
+          <span class="theme-num">02</span>
+          <h3>నిజమైన మెస్సీయ రాజు</h3>
+          <p>“దావీదు కుమారుడు” అనే బిరుదు ఆయన రాజ్యాన్ని సూచిస్తుంది. కానీ ఆయన రాజ్యం కేవలం రాజకీయ విముక్తికి పరిమితం కాదు; తన ప్రజలను పాపముల నుండి విడిపించే రాజ్యం.</p>
+        </article>
+        <article class="theme-item">
+          <span class="theme-num">03</span>
+          <h3>పాపముల నుండి రక్షించు రక్షకుడు</h3>
+          <p>యేసు కేవలం మంచి బోధకుడు, అద్భుతాలు చేసే వ్యక్తి లేదా నైతిక ఆదర్శం మాత్రమే కాదు. బాధ, పేదరికం కంటే లోతైన పాప సమస్య నుండి మనిషిని రక్షించడానికి వచ్చారు.</p>
+        </article>
+        <article class="theme-item">
+          <span class="theme-num">04</span>
+          <h3>పాపుల మధ్య పనిచేసే దేవుని కృప</h3>
+          <p>వంశావళిలో దావీదు పాపము, అన్యజనులు, సంక్లిష్ట జీవిత కథలు ఉన్నాయి. దేవుడు పాపాన్ని సమర్థించడు, కానీ పాపంతో విరిగిపోయిన చరిత్రలోనూ ఆయన కృప పనిచేస్తుంది.</p>
+        </article>
+        <article class="theme-item">
+          <span class="theme-num">05</span>
+          <h3>సమస్త జనములకు దేవుని రక్షణ</h3>
+          <p>తామారు, రాహాబు, రూతు ప్రస్తావనలు మరియు అబ్రాహాము వాగ్దానం దేవుని రక్షణ ఒకే జాతికి పరిమితం కాదని చూపుతాయి (మత్తయి 28:19తో సంపూర్ణత).</p>
+        </article>
+        <article class="theme-item">
+          <span class="theme-num">06</span>
+          <h3>దేవుడు మనకు తోడు</h3>
+          <p>యేసు (దేవుడు రక్షిస్తాడు) మరియు ఇమ్మానుయేలు (దేవుడు మనకు తోడు) అనే రెండు పేర్ల ద్వారా, దేవుడు దూరంగా ఉండి కాక మన మధ్యకు వచ్చి రక్షించాడని ప్రకటిస్తుంది.</p>
+        </article>
+      </div>
+
+      <!-- Interactive Study Check -->
+      <div class="editorial-split">
+        <div class="split-grid">
+          <div class="dossier-panel-bare" style="border-top: 0; padding-top: 0;">
+            <span class="section-label">ముగింపు సారాంశం</span>
+            <h3>నాలుగు వాక్యాలలో మత్తయి 1</h3>
+            <ul style="margin: var(--space-sm) 0 0 0; padding-left: var(--space-lg); display: grid; gap: var(--space-sm);">
+              <li><strong>అబ్రాహాము కుమారుడు:</strong> దేవుని వాగ్దానాల నెరవేర్పు.</li>
+              <li><strong>దావీదు కుమారుడు:</strong> వాగ్దానం చేయబడిన మెస్సీయ రాజు.</li>
+              <li><strong>యేసు:</strong> తన ప్రజలను వారి పాపముల నుండి రక్షించు రక్షకుడు.</li>
+              <li><strong>ఇమ్మానుయేలు:</strong> దేవుడు మనతో ఉన్నాడనే సత్యానికి పరిపూర్ణ వ్యక్తీకరణ.</li>
+            </ul>
+            <p style="margin-top: var(--space-md);">
+              మానవ చరిత్రలో పాపం, వైఫల్యం మరియు చీకటి ఉన్నప్పటికీ, దేవుడు తన రక్షణ ప్రణాళికను ఆపలేదు. సరైన సమయంలో ఆయన తన కుమారుని పంపాడు — మనతో ఉండటానికి మరియు మనలను పాపముల నుండి రక్షించడానికి.
+            </p>
+          </div>
+
+          <div class="dossier-panel">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm);">
+              <span class="section-label" style="margin-bottom: 0;">అధ్యయన అవగాహన తనిఖీ</span>
+              <span id="quiz-progress" class="tag">ప్రశ్న 1 / 5</span>
+            </div>
+            <h3 id="quiz-question-text"></h3>
+            <div id="quiz-options-box" class="quiz-options"></div>
+            <div id="quiz-feedback-box" class="quiz-feedback" style="display: none;" aria-live="polite"></div>
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm); border-top: var(--rule-column); padding-top: var(--space-sm);">
+              <span id="quiz-score-label" class="num-fig" style="color: var(--on-surface-variant); font-size: var(--label-size);">స్కోరు: 0 / 5</span>
+              <div class="btn-row">
+                <button type="button" class="btn-secondary" id="quiz-reset-btn" onclick="resetQuiz(this)">మళ్లీ ప్రారంభించు</button>
+                <button type="button" class="btn-primary" id="quiz-next-btn" onclick="nextQuestion()">తదుపరి ప్రశ్న</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOURCE FOOTER -->
+    <footer class="source-footer">
+      <strong>ఆధారం &amp; గమనిక:</strong>
+      <span>ఈ ఇంటరాక్టివ్ వ్యాఖ్యాన అనుభవం వినియోగదారు అందించిన “మత్తయి సువార్తపై వ్యాఖ్యానం — అధ్యాయం 1 (యేసుక్రీస్తు వంశావళి మరియు జననం)” నోట్ మరియు అందులో ఉటంకించిన లేఖన భాగాల (మత్తయి 1:1–25; 28:19–20; లూకా 3:23–38; ఆదికాండము 12:3, 22:18, 38; 2 సమూయేలు 7:12–16; యెషయా 7:14, 9:6–7; యిర్మీయా 23:5–6) ఆధారంగా రూపొందించబడింది.</span>
+    </footer>
+
+  </main>
+
+  <script>
+    // Data Arrays (Template literals used throughout for safety)
+    const TITLES_DATA = [
+      {
+        tag: `గ్రీకు: క్రీస్తు · హెబ్రీ: మెస్సీయా`,
+        heading: `“యేసుక్రీస్తు” — అభిషిక్తుడైన రక్షకుడు`,
+        body: `“క్రీస్తు” అనేది యేసు ఇంటిపేరు కాదు; అది ఒక బిరుదు. గ్రీకులో క్రీస్తు అంటే “అభిషిక్తుడు”, దీనికి సమానమైన హెబ్రీ పదం “మెస్సీయా”. పాత నిబంధనలో రాజులు, యాజకులు ప్రత్యేక సేవ కోసం అభిషేకించబడేవారు. తన ప్రజలను నడిపించడానికి, రక్షించడానికి దేవుడు పంపే అభిషిక్తుడైన రాజుగా మత్తయి మొదటి వాక్యంలోనే యేసును పరిచయం చేస్తున్నాడు.`,
+        refs: `సంబంధిత భాగాలు: మత్తయి 1:1, 1:16, 1:21`
+      },
+      {
+        tag: `రాజ్య నిరీక్షణ · మెస్సీయ బిరుదు`,
+        heading: `“దావీదు కుమారుడు” — వాగ్దాన రాజ్య వారసుడు`,
+        body: `ఇది కేవలం దావీదు వంశంలో జన్మించాడనే సూచన మాత్రమే కాదు; దావీదుకు దేవుడు చేసిన రాజ్యవాగ్దానం నెరవేరే మెస్సీయ ఆశకు సంకేతం. మత్తయి సువార్త అంతటా ప్రజలు యేసు వద్ద సహాయం, స్వస్థత, కరుణ కోసం మొరపెట్టుకున్నప్పుడు ఈ బిరుదును ఉపయోగిస్తారు.`,
+        refs: `పాత నిబంధన పునాది: 2 సమూయేలు 7:12–16 · యెషయా 9:6–7 · యిర్మీయా 23:5–6`
+      },
+      {
+        tag: `నిబంధన &amp; సర్వజన ఆశీర్వాదం`,
+        heading: `“అబ్రాహాము కుమారుడు” — సమస్త జనులకు ఆశీర్వాదం`,
+        body: `అబ్రాహాము సంతానం ద్వారా భూమిమీదనున్న సమస్త జనములు ఆశీర్వదించబడతాయని దేవుడు వాగ్దానం చేశాడు. యేసును అబ్రాహాము కుమారుడని పిలవడం ద్వారా మత్తయి రెండు సత్యాలను చూపుతాడు: యేసు నిజంగా యూదుల చరిత్రలో భాగమైనవాడు, మరియు అబ్రాహాము వాగ్దానం యేసులో విశ్వవ్యాప్త నెరవేర్పును పొందుతుంది.`,
+        refs: `ప్రారంభం నుండి ముగింపు వరకు: ఆదికాండము 12:3; 22:18 → మత్తయి 28:19`
+      },
+      {
+        tag: `ఆదికాండము ప్రతిధ్వని`,
+        heading: `“వంశావళి గ్రంథము” — కొత్త ఆరంభం`,
+        body: `మత్తయి 1:1లో ఉపయోగించిన పదజాలం ఆదికాండము ప్రారంభ భాగాలను గుర్తుచేస్తుంది. యేసు రాకతో దేవుని రక్షణ కార్యంలో ఒక కొత్త దశ ప్రారంభమవుతుందని వ్యాఖ్యాతలు గమనిస్తారు. ఆదాము ద్వారా పాప ప్రభావం మానవ చరిత్రలో ప్రవేశించినట్లయితే, యేసు తన ప్రజలను వారి పాపముల నుండి రక్షించడానికి వచ్చారు (1:21).`,
+        refs: `లేఖన అనుసంధానం: ఆదికాండము ప్రారంభ భాగాలు ↔ మత్తయి 1:1, 1:21`
+      }
+    ];
+
+    const ERAS_DATA = [
+      {
+        tag: `మొదటి 14 తరాలు · వాగ్దాన ప్రారంభం`,
+        heading: `అబ్రాహాము నుండి దావీదు వరకు`,
+        body: `దేవుడు అబ్రాహాముతో నిబంధన చేసి, అతని ద్వారా ఒక ప్రజను నిర్మించి, చివరికి సమస్త జనములకు ఆశీర్వాదం కలిగించాలనే ఉద్దేశ్యాన్ని ఇక్కడ ప్రారంభించాడు. ఇస్సాకు, యాకోబుల మీదుగా ఈ వాగ్దాన చరిత్ర దావీదు వరకు నడిచింది.`
+      },
+      {
+        tag: `రెండవ 14 తరాలు · రాజ్య వాగ్దానం`,
+        heading: `దావీదు నుండి బబులోను చెర వరకు`,
+        body: `దావీదు దగ్గరకు వచ్చినప్పుడు మత్తయి అతనిని ప్రత్యేకంగా “రాజైన దావీదు” (1:6) అని పేర్కొంటాడు. ఇక్కడ వంశావళిలో రాజ్య భావన స్పష్టమవుతుంది. సొలొమోను ద్వారా కొనసాగిన ఈ రాజవంశ చరిత్ర చివరకు బబులోను చెర వరకు వెళ్లింది.`
+      },
+      {
+        tag: `మూడవ 14 తరాలు · తీర్పు, నిరీక్షణ &amp; నెరవేర్పు`,
+        heading: `బబులోను చెర నుండి క్రీస్తు వరకు`,
+        body: `బబులోను చెరలో రాజ్యం పతనమైంది, ప్రజలు చెరకు వెళ్లారు. అయినప్పటికీ మత్తయి వంశావళి చెరతో ఆగిపోదు. మానవుల పాపం, వైఫల్యం మరియు తీర్పు దేవుని రక్షణ ప్రణాళికను నిలిపివేయలేవు; చెర తర్వాత కూడా వంశం కొనసాగి చివరకు యేసుక్రీస్తులో పరిపూర్ణతకు చేరింది.`
+      }
+    ];
+
+    const WOMEN_DATA = [
+      {
+        tag: `ఆదికాండము 38 · ఊహించని వాగ్దాన కొనసాగింపు`,
+        name: `తామారు`,
+        summary: `తామారు జీవితం అసాధారణమైన మరియు సంక్లిష్టమైన కుటుంబ పరిస్థితితో ముడిపడి ఉంది.`,
+        meaning: `ఆమె ద్వారా దేవుని వాగ్దాన చరిత్ర కొనసాగడం ఒక బలమైన సత్యాన్ని చూపుతుంది: మానవ పరిస్థితులు ఎంత గందరగోళంగా ఉన్నా, దేవుని ఉద్దేశ్యం కార్యరూపం దాల్చగలదు.`
+      },
+      {
+        tag: `యెరికో · అన్యజనురాలి విశ్వాసం`,
+        name: `రాహాబు`,
+        summary: `రాహాబు యెరికోలో నివసించిన అన్యజనురాలు. ఆమె గత జీవితం సామాజికంగా గౌరవించదగినదిగా పరిగణించబడేది కాదు.`,
+        meaning: `అయినప్పటికీ ఆమె దేవునిపై విశ్వాసంతో స్పందించింది మరియు రక్షణ చరిత్రలో భాగమైంది. దేవుని కృప గత జీవితపు మచ్చలను దాటి పనిచేస్తుందని ఇది రుజువు చేస్తుంది.`
+      },
+      {
+        tag: `మోయాబీయురాలు · దావీదు వంశంలో స్థానం`,
+        name: `రూతు`,
+        summary: `రూతు ఇశ్రాయేలు బయటి జాతికి చెందిన మోయాబీయురాలు.`,
+        meaning: `అయినప్పటికీ ఆమె ఇశ్రాయేలు దేవునితో తనను అనుసంధానించుకుని దావీదు వంశంలో భాగమైంది. అబ్రాహాము ద్వారా సమస్త జనములకు ఆశీర్వాదం అనే వాగ్దానాన్ని ఇది ప్రతిబింబిస్తుంది.`
+      },
+      {
+        tag: `దావీదు పాపపు గుర్తు · కృప లోతు`,
+        name: `ఊరియా భార్య (బత్షెబా)`,
+        summary: `మత్తయి ఆమె పేరును “బత్షెబా” అని చెప్పకుండా “ఊరియా భార్య” అని ప్రత్యేకంగా పేర్కొంటాడు.`,
+        meaning: `ఇది దావీదు తన అధికారాన్ని దుర్వినియోగం చేసి చేసిన పాపాన్ని, ఊరియా మరణాన్ని గుర్తుచేస్తుంది. యేసు వంశావళిలో పరిపూర్ణులు మాత్రమే కాక పాపులు, విఫలమైనవారు కూడా ఉన్నారని చూపుతూ — “తన ప్రజలను వారి పాపముల నుండి రక్షించును” (1:21) అనే కృపకు దారి తీస్తుంది.`
+      }
+    ];
+
+    const BIRTH_STEPS = [
+      {
+        ref: `మత్తయి 1:18`,
+        title: `యూదుల నిశ్చితార్థం మరియు పరిశుద్ధాత్మ గర్భధారణ`,
+        verse: `“యేసు క్రీస్తు జననవిధ మెట్లనగా, ఆయన తల్లియైన మరియ యోసేపునకు ప్రధానము చేయబడిన తరువాత వారేకము కాకమునుపు ఆమె పరిశుద్ధాత్మవలన గర్భవతిగా ఉండెను.”`,
+        body: `ఆ కాలంలోని యూదుల నిశ్చితార్థం నేటి సాధారణ ఎంగేజ్‌మెంట్‌తో పోల్చలేము. అది ఒక బలమైన చట్టపరమైన బంధం; సహజీవనం ప్రారంభం కాకపోయినా దాన్ని రద్దు చేయడానికి విడాకుల ప్రక్రియ అవసరమయ్యేది (అందుకే 1:19లో యోసేపును “భర్త” అని పిలిచారు). మత్తయి అనవసరమైన ఊహాగానాలకు వెళ్లకుండా, మరియ గర్భధారణకు మానవ తండ్రి కారణం కాదని, పరిశుద్ధాత్మ కార్యం ద్వారానే జరిగిందని గౌరవపూర్వకంగా తెలియజేస్తున్నాడు.`
+      },
+      {
+        ref: `మత్తయి 1:19`,
+        title: `యోసేపు వ్యక్తిత్వం: నీతి మరియు కరుణల అరుదైన సమ్మేళనం`,
+        verse: `“ఆమె భర్తయైన యోసేపు నీతిమంతుడైయుండి ఆమెను అవమానపరచనొల్లక రహస్యముగా ఆమెను విడనాడ ఉద్దేశించెను.”`,
+        body: `పరిశుద్ధాత్మ గర్భధారణ విషయం అప్పటికి యోసేపుకు తెలియదు. అతడు “నీతిమంతుడు” కాబట్టి ధర్మాన్ని నిర్లక్ష్యం చేయలేకపోయాడు; అదే సమయంలో బహిరంగ న్యాయస్థానం ముందు మరియను అవమానపరచాలని కోరుకోలేదు. అందుకే రహస్యంగా విడనాడాలని నిర్ణయించుకున్నాడు.`,
+        dualVirtue: true
+      },
+      {
+        ref: `మత్తయి 1:20`,
+        title: `స్వప్నంలో దేవదూత: “దావీదు కుమారుడవైన యోసేపూ”`,
+        verse: `“దావీదు కుమారుడవైన యోసేపూ, నీ భార్యయైన మరియను చేర్చుకొనుటకు భయపడకుము, ఆమె గర్భము ధరించినది పరిశుద్ధాత్మవలన కలిగినది.”`,
+        body: `మత్తయి 1–2 అధ్యాయాలలో దేవుడు స్వప్నాల ద్వారా నడిపిస్తాడు. 1:1లో యేసును “దావీదు కుమారుడు” అన్నట్లే, ఇక్కడ దూత యోసేపును కూడా “దావీదు కుమారుడా” అని సంబోధిస్తాడు. యోసేపు మరియను చట్టబద్ధంగా భార్యగా స్వీకరించడం ద్వారా, యేసు దావీదు వంశంతో చట్టపరమైన సంబంధాన్ని పొందుతాడు — అయినప్పటికీ గర్భధారణ పరిశుద్ధాత్మవలన మాత్రమే జరిగింది.`
+      },
+      {
+        ref: `మత్తయి 1:21–23`,
+        title: `రెండు నామాలు: “యేసు” (రక్షణ) మరియు “ఇమ్మానుయేలు” (దేవుడు మనకు తోడు)`,
+        verse: `“తన ప్రజలను వారి పాపములనుండి ఆయనే రక్షించును గనుక ఆయనకు యేసు అను పేరు పెట్టుదువనెను... ఆయనకు ఇమ్మానుయేలను పేరు పెట్టుదురు... దేవుడు మనకు తోడని అర్థము.”`,
+        body: `హెబ్రీ/అరామిక్ రూపమైన ‘యేషువా’ (యేసు) అంటే “యెహోవా రక్షిస్తారు”. యూదులు రాజకీయ శత్రువుల నుండి విముక్తిని ఆశించినా, దూత మూల సమస్యను చెప్పాడు: యేసు పాప సమస్య నుండి రక్షించడానికి వచ్చారు. మత్తయి యెషయా 7:14ను (ఆహాజు రాజు సంక్షోభ సందర్భంలోని ప్రవచనం; హెబ్రీ పదం ‘అల్మా’ మరియు గ్రీకు అనువాదంలో ‘కన్య’ భావం) ఉటంకిస్తూ, యేసులో “దేవుడు మనకు తోడు” (ఇమ్మానుయేలు) అనే సత్యం సంపూర్ణంగా నెరవేరిందని ప్రకటిస్తున్నాడు.`
+      },
+      {
+        ref: `మత్తయి 1:24–25`,
+        title: `మాటలకంటే మౌన విధేయత మరియు చట్టపరమైన స్వీకరణ`,
+        verse: `“యోసేపు నిద్రమేలుకొని ప్రభువు దూత తనకు ఆజ్ఞాపించిన ప్రకారము చేసి... ఆమె కుమారుని కను వరకు ఆమెను ఎరుగకుండెను; అతడు ఆ కుమారునికి యేసు అను పేరు పెట్టెను.”`,
+        body: `మత్తయి 1లో యోసేపు ఒక్క మాట మాట్లాడడు; అతని మాటల కంటే అతని విధేయతే మాట్లాడుతుంది. గర్భవతియైన మరియను స్వీకరించడం ద్వారా ప్రజల అపార్థం, విమర్శలు ఎదురయ్యే అవకాశం ఉన్నా దేవుని మాటకు ప్రాధాన్యత ఇచ్చాడు. యేసు జననం వరకు కన్యత్వాన్ని కాపాడుతూ, ఆ శిశువుకు “యేసు” అని పేరు పెట్టడం ద్వారా యోసేపు తన కుటుంబంలో యేసును చట్టబద్ధంగా కుమారునిగా స్వీకరించాడు.`
+      }
+    ];
+
+    const QUIZ_DATA = [
+      {
+        q: `హెబ్రీ గెమాట్రియా ప్రకారం “దావీదు” (דָּוִד) అనే పేరులోని అక్షరాల సంఖ్యా విలువ ఎంత?`,
+        options: [`7`, `12`, `14`, `21`],
+        correct: 2,
+        explanation: `దాలెత్ (4) + వావ్ (6) + దాలెత్ (4) = 14. మత్తయి తన వంశావళిని మూడు 14 తరాల భాగాలుగా అమర్చడానికి ఇది ఒక సాధ్యమైన కారణంగా పండితులు గమనిస్తారు.`
+      },
+      {
+        q: `మత్తయి తన వంశావళిలో “బత్షెబా” అని నేరుగా పేరు చెప్పకుండా “ఊరియా భార్య” అని ఎందుకు పేర్కొన్నాడు?`,
+        options: [
+          `ఆమె అసలు పేరు మత్తయికి తెలియకపోవడం వల్ల`,
+          `దావీదు తన అధికారాన్ని దుర్వినియోగం చేసి చేసిన పాపాన్ని గుర్తుచేయడానికి`,
+          `లూకా వంశావళితో పోలిక కోసం`,
+          `ఆమె యాజక వంశానికి చెందినదని చూపడానికి`
+        ],
+        correct: 1,
+        explanation: `“ఊరియా భార్య” అని పేర్కొనడం దావీదు చేసిన పాపాన్ని గుర్తుచేస్తుంది — యేసు వంశావళిలో పాపుల కథలు ఉన్నాయని, వారినే రక్షించడానికి యేసు వచ్చాడని చూపుతుంది.`
+      },
+      {
+        q: `మత్తయి 1:21 ప్రకారం “యేసు” అనే నామానికి దేవదూత ఇచ్చిన ప్రధాన వివరణ ఏమిటి?`,
+        options: [
+          `రోమా సామ్రాజ్యం నుండి తన ప్రజలను విడిపించును`,
+          `తన ప్రజలను వారి పాపముల నుండి ఆయనే రక్షించును`,
+          `దావీదు సింహాసనాన్ని రాజకీయంగా పునరుద్ధరించును`,
+          `ఆలయంలో గొప్ప యాజకునిగా సేవ చేయును`
+        ],
+        correct: 1,
+        explanation: `మనిషి సమస్య కేవలం రాజకీయ బానిసత్వం లేదా పేదరికం కాదు — వాటికంటే లోతైన పాప సమస్య నుండి రక్షించడానికి యేసు వచ్చారు.`
+      },
+      {
+        q: `మత్తయి 1:19లో యోసేపు వ్యక్తిత్వంలోని ఏ రెండు అంశాలు కలిసి కనిపిస్తాయి?`,
+        options: [
+          `కోపం మరియు తొందరపాటు`,
+          `భయం మరియు మౌనం`,
+          `నీతి (ధర్మాన్ని గౌరవించడం) మరియు కరుణ (అవమానపరచకపోవడం)`,
+          `అధికారం మరియు గర్వం`
+        ],
+        correct: 2,
+        explanation: `యోసేపు నీతిని విడిచిపెట్టలేదు, కరుణనూ విడిచిపెట్టలేదు — మరియను బహిరంగంగా అవమానపరచకుండా రహస్యంగా విడనాడ ఉద్దేశించాడు.`
+      },
+      {
+        q: `మత్తయి 1:23 (“ఇమ్మానుయేలు — దేవుడు మనకు తోడు”) అనే సత్యం సువార్త చివర్లో ఏ వచనంతో అనుసంధానమవుతుంది?`,
+        options: [
+          `మత్తయి 28:20 (“నేను యుగసమాప్తి వరకు సదాకాలము మీతో కూడ ఉన్నాను”)`,
+          `మత్తయి 24:14`,
+          `మత్తయి 16:18`,
+          `మత్తయి 5:3`
+        ],
+        correct: 0,
+        explanation: `మత్తయి సువార్త “దేవుడు మనకు తోడు” (1:23) అనే భావంతో ప్రారంభమై, పునరుత్థానమైన యేసు “సదాకాలము మీతో కూడ ఉన్నాను” (28:20) అనే వాగ్దానంతో ముగుస్తుంది.`
+      }
+    ];
+
+    let activeGem = [true, true, true];
+    const gemValues = [4, 6, 4];
+    let currentBirthStep = 0;
+    let currentQuizIdx = 0;
+    let quizScore = 0;
+    let quizAnswered = false;
+
+    function scrollToSection(id) {
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function selectTitle(index) {
+      const item = TITLES_DATA[index];
+      const box = document.getElementById('title-detail-box');
+      if (!item || !box) return;
+
+      for (let i = 0; i < TITLES_DATA.length; i++) {
+        const btn = document.getElementById('tab-title-' + i);
+        if (btn) {
+          const active = i === index;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        }
+      }
+
+      box.classList.remove('fade-panel');
+      void box.offsetWidth;
+      box.classList.add('fade-panel');
+      box.innerHTML = `
+        <span class="tag">${item.tag}</span>
+        <h3 style="margin-top: var(--space-xs);">${item.heading}</h3>
+        <p style="margin-top: var(--space-sm);">${item.body}</p>
+        <p style="font-family: var(--font-label); font-weight: 700; font-size: var(--label-size); color: var(--primary); margin-bottom: 0;">${item.refs}</p>
+      `;
+    }
+
+    function selectEra(index) {
+      const item = ERAS_DATA[index];
+      const box = document.getElementById('era-detail-box');
+      if (!item || !box) return;
+
+      for (let i = 0; i < ERAS_DATA.length; i++) {
+        const btn = document.getElementById('era-btn-' + i);
+        if (btn) {
+          const active = i === index;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        }
+      }
+
+      box.classList.remove('fade-panel');
+      void box.offsetWidth;
+      box.classList.add('fade-panel');
+      box.innerHTML = `
+        <span class="tag">${item.tag}</span>
+        <h3 style="margin-top: var(--space-xs);">${item.heading}</h3>
+        <p style="margin-top: var(--space-sm); margin-bottom: 0;">${item.body}</p>
+      `;
+    }
+
+    function toggleGematria(index) {
+      activeGem[index] = !activeGem[index];
+      updateGematriaDisplay();
+    }
+
+    function resetGematria() {
+      activeGem = [true, true, true];
+      updateGematriaDisplay();
+    }
+
+    function updateGematriaDisplay() {
+      const parts = [];
+      let total = 0;
+      for (let i = 0; i < 3; i++) {
+        const btn = document.getElementById('gem-btn-' + i);
+        if (btn) {
+          btn.classList.toggle('is-active', activeGem[i]);
+          btn.setAttribute('aria-pressed', activeGem[i] ? 'true' : 'false');
+        }
+        if (activeGem[i]) {
+          parts.push(gemValues[i]);
+          total += gemValues[i];
+        }
+      }
+      const eq = document.getElementById('gem-equation');
+      if (eq) {
+        if (parts.length === 0) {
+          eq.textContent = `0 (లెక్కించడానికి అక్షరాలను ఎంచుకోండి)`;
+        } else {
+          eq.textContent = parts.join(' + ') + ' = ' + total;
+        }
+      }
+    }
+
+    function selectWoman(index) {
+      const item = WOMEN_DATA[index];
+      const panel = document.getElementById('woman-detail-panel');
+      if (!item || !panel) return;
+
+      for (let i = 0; i < WOMEN_DATA.length; i++) {
+        const btn = document.getElementById('woman-tab-' + i);
+        if (btn) {
+          const active = i === index;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        }
+      }
+
+      panel.classList.remove('fade-panel');
+      void panel.offsetWidth;
+      panel.classList.add('fade-panel');
+      panel.innerHTML = `
+        <div class="columns-2">
+          <div>
+            <span class="section-label">${item.tag}</span>
+            <h3>${item.name}</h3>
+            <p style="margin-top: var(--space-sm); margin-bottom: 0;">${item.summary}</p>
+          </div>
+          <div>
+            <span class="section-label">వేదాంత ప్రాముఖ్యత</span>
+            <p style="margin-top: var(--space-xs); margin-bottom: 0;">${item.meaning}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function selectBirthStep(index) {
+      if (index < 0 || index >= BIRTH_STEPS.length) return;
+      currentBirthStep = index;
+      const step = BIRTH_STEPS[index];
+      const box = document.getElementById('birth-step-content');
+      const counter = document.getElementById('birth-step-counter');
+      const prevBtn = document.getElementById('birth-prev-btn');
+      const nextBtn = document.getElementById('birth-next-btn');
+      if (!box) return;
+
+      for (let i = 0; i < BIRTH_STEPS.length; i++) {
+        const btn = document.getElementById('birth-step-' + i);
+        if (btn) {
+          const active = i === index;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        }
+      }
+
+      const virtueMarkup = step.dualVirtue ? `
+        <div class="virtue-grid" style="margin-top: var(--space-md);">
+          <div class="virtue-box">
+            <span class="section-label">యోసేపు నీతి</span>
+            <p>దేవుని ధర్మాన్ని గౌరవిస్తూ, జరిగిన విషయాన్ని నిర్లక్ష్యం చేయకుండా నిజాయితీగా వ్యవహరించాడు.</p>
+          </div>
+          <div class="virtue-box">
+            <span class="section-label">యోసేపు కరుణ</span>
+            <p>చట్టాన్ని కఠినంగా అమలు చేసి మరియను బహిరంగంగా అవమానపరచకుండా, ప్రేమ–కరుణలతో రహస్యంగా విడనాడ ఉద్దేశించాడు.</p>
+          </div>
+        </div>
+      ` : ``;
+
+      box.classList.remove('fade-panel');
+      void box.offsetWidth;
+      box.classList.add('fade-panel');
+      box.innerHTML = `
+        <span class="tag">${step.ref}</span>
+        <h3 style="margin-top: var(--space-xs);">${step.title}</h3>
+        <blockquote class="scripture-quote">${step.verse}</blockquote>
+        <p>${step.body}</p>
+        ${virtueMarkup}
+      `;
+
+      if (counter) counter.textContent = `దశ ` + (index + 1) + ` / ` + BIRTH_STEPS.length;
+      if (prevBtn) prevBtn.disabled = index === 0;
+      if (nextBtn) nextBtn.disabled = index === BIRTH_STEPS.length - 1;
+    }
+
+    function stepBirth(delta) {
+      const next = currentBirthStep + delta;
+      if (next >= 0 && next < BIRTH_STEPS.length) {
+        selectBirthStep(next);
+      }
+    }
+
+    function renderQuiz() {
+      const item = QUIZ_DATA[currentQuizIdx];
+      const qEl = document.getElementById('quiz-question-text');
+      const optBox = document.getElementById('quiz-options-box');
+      const fbBox = document.getElementById('quiz-feedback-box');
+      const progEl = document.getElementById('quiz-progress');
+      const scoreEl = document.getElementById('quiz-score-label');
+      const nextBtn = document.getElementById('quiz-next-btn');
+
+      if (!item || !qEl || !optBox || !fbBox) return;
+
+      quizAnswered = false;
+      fbBox.style.display = 'none';
+      fbBox.innerHTML = ``;
+      qEl.textContent = item.q;
+      if (progEl) progEl.textContent = `ప్రశ్న ` + (currentQuizIdx + 1) + ` / ` + QUIZ_DATA.length;
+      if (scoreEl) scoreEl.textContent = `స్కోరు: ` + quizScore + ` / ` + QUIZ_DATA.length;
+      if (nextBtn) {
+        nextBtn.disabled = true;
+        nextBtn.textContent = currentQuizIdx === QUIZ_DATA.length - 1 ? `ఫలితం చూపు` : `తదుపరి ప్రశ్న`;
+      }
+
+      optBox.innerHTML = ``;
+      item.options.forEach(function (optText, idx) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'quiz-opt';
+        btn.textContent = optText;
+        btn.onclick = function () { answerQuiz(idx); };
+        optBox.appendChild(btn);
+      });
+    }
+
+    function answerQuiz(chosenIdx) {
+      if (quizAnswered) return;
+      quizAnswered = true;
+      const item = QUIZ_DATA[currentQuizIdx];
+      const optBox = document.getElementById('quiz-options-box');
+      const fbBox = document.getElementById('quiz-feedback-box');
+      const scoreEl = document.getElementById('quiz-score-label');
+      const nextBtn = document.getElementById('quiz-next-btn');
+      if (!item || !optBox || !fbBox) return;
+
+      const isCorrect = chosenIdx === item.correct;
+      if (isCorrect) quizScore += 1;
+
+      const buttons = optBox.querySelectorAll('button');
+      buttons.forEach(function (b, idx) {
+        b.disabled = true;
+        if (idx === item.correct) {
+          b.classList.add('is-correct');
+        } else if (idx === chosenIdx && !isCorrect) {
+          b.classList.add('is-wrong');
+        }
+      });
+
+      fbBox.style.display = 'block';
+      fbBox.innerHTML = `
+        <strong style="color: ${isCorrect ? 'var(--positive)' : 'var(--error)'};">
+          ${isCorrect ? 'సరైన సమాధానం.' : 'సరైన సమాధానం వేరేది.'}
+        </strong>
+        <p style="margin-top: var(--space-xs); margin-bottom: 0; font-size: 0.95rem;">${item.explanation}</p>
+      `;
+
+      if (scoreEl) scoreEl.textContent = `స్కోరు: ` + quizScore + ` / ` + QUIZ_DATA.length;
+      if (nextBtn) nextBtn.disabled = false;
+    }
+
+    function nextQuestion() {
+      if (currentQuizIdx < QUIZ_DATA.length - 1) {
+        currentQuizIdx += 1;
+        renderQuiz();
+      } else {
+        const qEl = document.getElementById('quiz-question-text');
+        const optBox = document.getElementById('quiz-options-box');
+        const fbBox = document.getElementById('quiz-feedback-box');
+        const nextBtn = document.getElementById('quiz-next-btn');
+        if (qEl) qEl.textContent = `అధ్యయన తనిఖీ పూర్తయింది — మీ స్కోరు: ` + quizScore + ` / ` + QUIZ_DATA.length;
+        if (optBox) optBox.innerHTML = ``;
+        if (fbBox) {
+          fbBox.style.display = 'block';
+          fbBox.innerHTML = `<p style="margin: 0;">మత్తయి 1వ అధ్యాయంలోని వంశావళి, 3×14 నిర్మాణం, నలుగురు స్త్రీలు, యేసు మరియు ఇమ్మానుయేలు నామాల ప్రాముఖ్యతను మీరు సమీక్షించారు. మరోసారి ప్రయత్నించడానికి “మళ్లీ ప్రారంభించు” పై క్లిక్ చేయండి.</p>`;
+        }
+        if (nextBtn) nextBtn.disabled = true;
+      }
+    }
+
+    function resetQuiz(btn) {
+      if (btn && btn.dataset.armed !== 'true' && (currentQuizIdx > 0 || quizAnswered)) {
+        btn.dataset.armed = 'true';
+        btn.textContent = `నిజంగా మళ్లీ ప్రారంభించాలా?`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = 'false';
+        btn.textContent = `మళ్లీ ప్రారంభించు`;
+      }
+      currentQuizIdx = 0;
+      quizScore = 0;
+      renderQuiz();
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      selectTitle(0);
+      selectEra(0);
+      selectWoman(0);
+      selectBirthStep(0);
+      renderQuiz();
+    });
+  </script>
+</body>
+</html>
